@@ -825,3 +825,5 @@ section.blk.tight { padding: 44px 0; }
 
 .case > div + div { margin-top: 44px; }
 .case h2 + .tl { margin-top: 18px; }
+
+[dir='rtl'] .hero h1 em { margin-inline-start: 0.14em; }
